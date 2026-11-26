@@ -6,6 +6,7 @@ author_profile: true
 ---
 - **AI for Computational MRI: From physics-informed imaging to clinically meaningful intelligence**\
    at Technical University of Munich, Germany, Sep 2026 [Oral]
+   at East China Normal University, China, Dec 2026 [Oral]
   
 - **AI-enabled cardiovascular MRI: From physics-informed imaging to clinically meaningful intelligence**\
    at British Heart Foundation Programme Networking Event, UK, Jun 2026 [Oral]
